@@ -31,6 +31,7 @@ root/
 
 ## Automatic Compression
 If you would rather have the plugin compressed automatically, you can instead use a directory for the **LKT** file. Instead of compressing the files yourself, you can also upload the raw **LKT** directory into your plugins folder like so.
+
 **Example:**
 ```
 root/
