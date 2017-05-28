@@ -1,7 +1,7 @@
 ## File Structure
 As of Lukkit 2.0, Lukkit allows for the use of various structures. Along with this, a plugin.yml similar to that of a Bukkit or Spigot plugin is used. To signify Lukkit plugin files, you must use a **LKT** file, a ZIP file with the .lkt file extension, or a directory ending in .lkt for automatic compression.
 
-## Compressed
+## Manual Compression
 If you do not need automatic compression for your Lukkit plugin, you can use the following file structure. The basic structure utilizes a single **LKT** file (a renamed ZIP file) to house the actual Lua program.
 
 When creating your Lukkit plugin, you should first create a single **LKT** directory to house your main files. Inside of this directory, you must create a config.yml file, a plugin.yml file, and a main.lua file. The config.yml file will be automatically loaded into the directory associated with the configuration for your plugin when the plugin is loaded. The main.lua file is used for the actual Lua code (your plugin). More information on the plugin.yml file will be provided further down in the documentation.
