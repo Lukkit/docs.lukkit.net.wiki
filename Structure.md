@@ -51,7 +51,7 @@ However, unlike regular Lukkit plugin, these will not be interpreted when Lukkit
 Lukkit uses the same plugin.yml file as Bukkit and Spigot plugins, with the exception of only a few slight changes.
 
 **Example:**
-``yaml
+```yaml
 name: CoolPlugin
 main: main.lua
 version: 1.3.4-dev
