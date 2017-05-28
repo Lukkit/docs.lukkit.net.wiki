@@ -46,3 +46,33 @@ root/
     \--spigot.jar
 ```
 However, unlike regular Lukkit plugin, these will not be interpreted when Lukkit first loads. Instead, a player that has acquired operator status must run the command **/lukkit package myplugin.lkt** for the plugin to be compressed, renamed, and verified.
+
+## plugin.yml
+Lukkit uses the same plugin.yml file as Bukkit and Spigot plugins, with the exception of only a few slight changes.
+
+**Example:**
+``yaml
+name: CoolPlugin
+main: main.lua
+version: 1.3.4-dev
+
+author: jammehcow
+authors: [UnwrittenFun, mathulk]
+
+commands:
+  cool:
+    description: Does something cool
+    usage: /<command> [slightly|kindof|really]
+    permission: cp.cool
+    permission-message: Not cool enough, sorry.
+
+permissions:
+  cp.cool:
+    description: Makes you cool.
+    default: op
+  cp.cooler:
+    description: Makes you coller than cool.
+    default: false
+    children:
+      cp.cool: true
+```
