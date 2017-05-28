@@ -1,4 +1,4 @@
-## File Structure
+### File Structure
 As of Lukkit 2.0, Lukkit allows for the use of various structures. Along with this, a plugin.yml similar to that of a Bukkit or Spigot plugin is used. To signify Lukkit plugin files, you must use a **LKT** file, a ZIP file with the .lkt file extension, or a directory ending in .lkt for automatic compression.
 
 ## Manual Compression
